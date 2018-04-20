@@ -1,10 +1,10 @@
 I think there are essentially two file formats required:
 
-1. A *squad* file,
+1. A **squad** file,
 
-2. A *lineup* file
+2. A **lineup** file
 
-A *lineup* file references a *squad* file and uses numbers to reference players. A *squad* file might look like:
+A **lineup** file references a *squad* file and uses numbers to reference players. A **squad** file might look like:
 
 ```rebol
 Red [
@@ -21,7 +21,7 @@ Shirt: Gold Number: Blue
 ...
 ```
 
-Then an associated *lineup* file might look like:
+Then an associated **lineup** file might look like:
 
 ```rebol
 Red [
