@@ -4,7 +4,7 @@ I think there are essentially two file formats required:
 
 2. A **lineup** file
 
-A **lineup** file references a *squad* file and uses numbers to reference players. A **squad** file might look like:
+A **lineup** file references a **squad** file and uses numbers to reference players. A **squad** file might look like:
 
 ```rebol
 Red [
