@@ -2,4 +2,4 @@
 
 A soccer lineup creator for Red
 
-* [File Format](File_Format)
+* [File Format](File-Format)
