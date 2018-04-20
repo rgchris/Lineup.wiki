@@ -10,7 +10,7 @@ A **lineup** file references a **squad** file and uses numbers to reference play
 Red [
     Title: "My Team"
     Date: 21-Apr-2018
-    Type: 'squad
+    Type: squad
 ]
 
 Shirt: Gold Number: Blue
@@ -27,7 +27,7 @@ Then an associated **lineup** file might look like:
 Red [
     Title: "Lineup vs. Reds"
     Date: 28-Apr-2018
-    Type: 'lineup
+    Type: lineup
 ]
 
 Squad: %my-team.red
